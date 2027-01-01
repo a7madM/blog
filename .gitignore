@@ -2,3 +2,6 @@
 public/
 resources/_gen/
 .hugo_build.lock
+# private server setup, kept out of this public repo
+/deploy.sh
+/deploy/
